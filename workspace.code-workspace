@@ -1,0 +1,40 @@
+{
+	"folders": [
+		{
+			"name": "ZigEye",
+			"path": "ZigEye"
+		},
+		{
+			"name": "EAR",
+			"path": "EAR"
+		},
+		{
+			"name": "cam_web",
+			"path": "cam_web"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"cstddef": "cpp",
+			"array": "cpp",
+			"hash_map": "cpp",
+			"deque": "cpp",
+			"forward_list": "cpp",
+			"list": "cpp",
+			"string": "cpp",
+			"unordered_map": "cpp",
+			"unordered_set": "cpp",
+			"vector": "cpp",
+			"string_view": "cpp",
+			"initializer_list": "cpp",
+			"regex": "cpp",
+			"valarray": "cpp",
+			"format": "cpp",
+			"ranges": "cpp",
+			"span": "cpp",
+			"text_encoding": "cpp",
+			"cstdint": "cpp",
+			"ostream": "cpp"
+		}
+	}
+}

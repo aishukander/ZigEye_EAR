@@ -1,0 +1,17 @@
+ZigEye/.pio
+ZigEye/.vscode/.browse.c_cpp.db*
+ZigEye/.vscode/c_cpp_properties.json
+ZigEye/.vscode/launch.json
+ZigEye/.vscode/ipch
+ZigEye/include/Secrets.h
+ZigEye/.gitignore
+
+cam_web/.pio
+cam_web/.vscode/.browse.c_cpp.db*
+cam_web/.vscode/c_cpp_properties.json
+cam_web/.vscode/launch.json
+cam_web/.vscode/ipch
+cam_web/include/Secrets.h
+cam_web/.gitignore
+
+EAR/.venv
